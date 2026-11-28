@@ -1,0 +1,146 @@
+{
+  "format": 1,
+  "records": [
+    {
+      "id": "r01",
+      "kind": "notice",
+      "namespace": "north",
+      "received_order": 1,
+      "title": "青棠岗位组公告",
+      "text": "2026年8月31日前毕业。具有一年基层经历，或志愿项目满两个服务季的，可以报考。基层经历的计算参见附件。",
+      "references": []
+    },
+    {
+      "id": "r02",
+      "kind": "annex",
+      "namespace": "north",
+      "received_order": 2,
+      "title": "基层经历范围",
+      "text": "派遣人员在基层常驻服务可计，集中培训期间除外。只折抵基层经历，志愿项目须按服务季单独证明。",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r03",
+      "kind": "notice",
+      "namespace": "south",
+      "received_order": 3,
+      "title": "另一单位的同名岗位",
+      "text": "青棠岗位要求当年六月前毕业且有一年服务经历。",
+      "references": []
+    },
+    {
+      "id": "r04",
+      "kind": "submission",
+      "namespace": "north",
+      "received_order": 4,
+      "title": "申请甲",
+      "text": "我预计7月底毕业，去年起在北边办事站工作，合同和派遣公司签的。中途去培训了两个月。",
+      "references": []
+    },
+    {
+      "id": "r05",
+      "kind": "submission",
+      "namespace": "north",
+      "received_order": 5,
+      "title": "申请乙",
+      "text": "我已毕业，在志愿项目里连着干了前年秋季和去年的两个阶段，第二个阶段的证明稍后补。",
+      "references": []
+    },
+    {
+      "id": "r06",
+      "kind": "slot",
+      "namespace": "north",
+      "received_order": 6,
+      "title": "核验座位 S1",
+      "text": "8月29日9时，仅教育日期，可核一人。",
+      "references": []
+    },
+    {
+      "id": "r07",
+      "kind": "slot",
+      "namespace": "north",
+      "received_order": 7,
+      "title": "核验座位 S2",
+      "text": "8月30日10时，教育及基层经历资质，可核一人。",
+      "references": []
+    },
+    {
+      "id": "r08",
+      "kind": "receipt",
+      "namespace": "north",
+      "received_order": 8,
+      "title": "已预约的初次回执",
+      "text": "8月28日签发。甲已预约S1进行毕业核对，申请人已确认到场。截止时间为8月30日18时。",
+      "references": [
+        "r04",
+        "r06"
+      ]
+    },
+    {
+      "id": "r09",
+      "kind": "correction",
+      "namespace": "north",
+      "received_order": 9,
+      "title": "岗位组局部更正",
+      "text": "8月29日公布，适用于8月27日起受理的青棠岗位申请。毕业日期延至9月15日。基层经历须核对服务地。其他条件照旧。",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r10",
+      "kind": "evidence",
+      "namespace": "north",
+      "received_order": 10,
+      "title": "申请甲的补件",
+      "text": "毕业证所载日期8月26日。派遣证明未记载常驻服务，但培训名单列为全日集中培训两个月。",
+      "references": [
+        "r04"
+      ]
+    },
+    {
+      "id": "r11",
+      "kind": "evidence",
+      "namespace": "north",
+      "received_order": 11,
+      "title": "申请乙的补件",
+      "text": "志愿项目只确认春季和暑期均属第一服务季，下一轮要到10月。",
+      "references": [
+        "r05"
+      ]
+    },
+    {
+      "id": "r12",
+      "kind": "slot",
+      "namespace": "north",
+      "received_order": 12,
+      "title": "核验座位 S3",
+      "text": "8月31日9时，全部资质，可核两人。",
+      "references": []
+    },
+    {
+      "id": "r13",
+      "kind": "submission",
+      "namespace": "south",
+      "received_order": 13,
+      "title": "申请甲另报",
+      "text": "青棠岗位。我持有去年六月的学校结业记录，但尚未确认是否有毕业证。",
+      "references": [
+        "r03"
+      ]
+    },
+    {
+      "id": "r14",
+      "kind": "submission",
+      "namespace": "north",
+      "received_order": 14,
+      "title": "申请丙",
+      "text": "我会在月底拿证，有两项志愿项目都完成了，我只能8月30日上午到。",
+      "references": [
+        "r01"
+      ]
+    }
+  ]
+}
